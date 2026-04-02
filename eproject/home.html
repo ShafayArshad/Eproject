@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOTOLAB - Home</title>
+    <!-- Tailwind & Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER (Include on all pages) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-bg/90 backdrop-blur-md border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="home.html" class="flex items-center gap-3">
+    <img src="Black Camera Icon Photography Logo.jpg" alt="FOTOLAB Logo" class="h-12 w-auto">
+
+    <span class="font-display text-2xl lg:text-3xl tracking-wide text-fg">
+        FOTOLAB
+    </span>
+</a>
+                <a href="home.html" class="flex items-center gap-3">
+                    
+                </a>
+                <nav class="hidden lg:flex gap-8">
+                    <a href="home.html" class="nav-link active">Home</a>
+                    <a href="product.html" class="nav-link">Products</a>
+                    <a href="brands.html" class="nav-link">Brands</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <a href="product.html" class="btn-primary hidden sm:block">Browse Catalog</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20">
+        <div class="hero-bg absolute inset-0 overflow-hidden pointer-events-none"></div>
+        <div class="absolute inset-0 overflow-hidden -z-10">
+            <div id="heroSlider" class="w-full h-full">
+                <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 hero-slide active" style="background: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=80') center/cover;"></div>
+                <div class="absolute inset-0 bg-cover bg-center transition-opacity duration-1000 hero-slide" style="background: url('https://images.unsplash.com/photo-1552168324-d612d77725e3?w=1920&q=80') center/cover;"></div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-bg via-bg/95 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 w-full">
+            <div class="max-w-2xl">
+                <p class="text-accent font-medium tracking-widest mb-4">ESTABLISHED 1999</p>
+                <h1 class="font-display text-6xl lg:text-8xl leading-none mb-6">CAPTURE YOUR<br/><span class="text-accent">VISION</span></h1>
+                <p class="text-xl text-muted mb-8">Premium photography equipment for professionals.</p>
+                <div class="flex gap-4">
+                    <a href="product.html" class="btn-primary">Explore Products</a>
+                    <a href="contact.html" class="btn-secondary">Visit Store</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-bg border-t border-border py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center text-muted text-sm">
+            <p>© 2026 FOTOLAB. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="all.js"></script>
+</body>
+</html>

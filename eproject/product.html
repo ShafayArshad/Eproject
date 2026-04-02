@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOTOLAB - Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pt-24"> <!-- pt-24 for fixed header -->
+
+    <!-- HEADER -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-bg/90 backdrop-blur-md border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="home.html" class="flex items-center gap-3">
+    <img src="Black Camera Icon Photography Logo.jpg" alt="FOTOLAB Logo" class="h-12 w-auto">
+
+    <span class="font-display text-2xl lg:text-3xl tracking-wide text-fg">
+        FOTOLAB
+    </span>
+</a>
+                <a href="home.html" class="flex items-center gap-3">
+                    
+                </a>
+                <nav class="hidden lg:flex gap-8">
+                    <a href="home.html" class="nav-link">Home</a>
+                    <a href="product.html" class="nav-link active">Products</a>
+                    <a href="brands.html" class="nav-link">Brands</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <a href="contact.html" class="btn-primary hidden sm:block">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CATEGORY FILTER -->
+    <section class="bg-surface border-b border-border py-6 sticky top-20 z-40">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-3" id="categoryNav">
+                <button class="category-pill active" data-category="all">All Products</button>
+                <button class="category-pill" data-category="cameras">Cameras</button>
+                <button class="category-pill" data-category="lenses">Lenses</button>
+                <button class="category-pill" data-category="audio">Audio</button>
+                <button class="category-pill" data-category="lighting">Lighting</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section class="max-w-7xl mx-auto px-4 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+            <h2 class="font-display text-4xl">CATALOG</h2>
+            <div class="flex gap-2" id="brandFilter">
+                <button class="brand-card active" data-brand="all">All</button>
+                <button class="brand-card" data-brand="canon">Canon</button>
+                <button class="brand-card" data-brand="nikon">Nikon</button>
+                <button class="brand-card" data-brand="sony">Sony</button>
+            </div>
+        </div>
+        
+        <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- JS Injected -->
+        </div>
+    </section>
+
+    <!-- COMPARE BAR (Fixed Bottom) -->
+    <div id="compareBar" class="fixed bottom-0 left-0 right-0 bg-surface border-t border-border p-4 transform translate-y-full transition-transform duration-300 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <span class="text-muted">Comparing (<span id="compareCount">0</span>):</span>
+                <div id="selectedProducts" class="flex gap-2"></div>
+            </div>
+            <div class="flex gap-3">
+                <button id="clearCompare" class="text-sm text-muted hover:text-white px-4">Clear</button>
+                <a href="compare.html" class="btn-primary text-sm">Compare Now</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="all.js"></script>
+</body>
+</html>
